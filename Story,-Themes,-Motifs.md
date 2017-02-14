@@ -5,4 +5,4 @@ On this page, we present concepts that bind our game world into a cohesive body.
 * Worlds smashed against each other
 
 # Needed
-A reason to fight
+* A reason to fight
